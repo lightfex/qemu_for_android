@@ -1,0 +1,30 @@
+[submodule "third_party/qemu"]
+	path = third_party/qemu
+	url = https://gitlab.com/qemu-project/qemu.git
+[submodule "third_party/glib"]
+	path = third_party/glib
+	url = https://gitlab.gnome.org/GNOME/glib.git
+[submodule "third_party/dtc"]
+	path = third_party/dtc
+	url = https://gitlab.com/qemu-project/dtc.git
+[submodule "third_party/pcre2"]
+	path = third_party/pcre2
+	url = https://github.com/PCRE2Project/pcre2.git
+[submodule "third_party/libffi"]
+	path = third_party/libffi
+	url = https://github.com/libffi/libffi.git
+[submodule "third_party/zlib"]
+	path = third_party/zlib
+	url = https://github.com/madler/zlib.git
+[submodule "third_party/keycodemapdb"]
+	path = third_party/keycodemapdb
+	url = https://gitlab.com/qemu-project/keycodemapdb.git
+[submodule "third_party/proxy-libintl"]
+	path = third_party/proxy-libintl
+	url = https://github.com/frida/proxy-libintl.git
+[submodule "third_party/berkeley-softfloat-3"]
+	path = third_party/berkeley-softfloat-3
+	url = https://gitlab.com/qemu-project/berkeley-softfloat-3.git
+[submodule "third_party/berkeley-testfloat-3"]
+	path = third_party/berkeley-testfloat-3
+	url = https://gitlab.com/qemu-project/berkeley-testfloat-3.git
